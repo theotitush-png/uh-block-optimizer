@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "uh_block_optimizer",
+  "version": "${version}",
+  "name": "Uh Block Optimizer",
+  "description": "Client-side quality-of-life foundation for responsive block placement, without bypassing server rules.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.uhblockoptimizer.UhBlockOptimizerClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.17.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
